@@ -26,7 +26,7 @@ public class DataLoader implements CommandLineRunner {
         InputStream inputStream = TypeReference.class.getResourceAsStream("/products.json");
         List<Product> products = mapper.readValue(inputStream, typeReference);
         productRepository.saveAll(products);
-        System.out.println("Products loaded into H2 database!");
+        System.out.println("Products loaded into demo db of MySQL database!");
     }
 }
 

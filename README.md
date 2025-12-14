@@ -1,6 +1,6 @@
 # 🛒 SpringBoot4 DEMO REST Client
 Product Service & REST Client is a Spring Boot 4 application suite. product-service provides REST APIs 
-to manage products with CRUD operations and H2 database support. product-rest-client demonstrates the 
+to manage products with CRUD operations and MySQL database support. product-rest-client demonstrates the 
 new Spring @HttpExchange client for consuming these APIs, replacing traditional RestTemplate with modern, 
 type-safe HTTP calls.
 
@@ -20,7 +20,7 @@ This repository contains two Spring Boot 4 projects:
 - [Modules](#modules)
 - [Running the Projects](#running-the-projects)
 - [API Endpoints](#api-endpoints)
-- [H2 Database Console](#h2-database-console)
+- [MySQL Database](#MySQL-DB)
 - [Usage Examples](#usage-examples)
 - [Architecture Diagram](#architecture-diagram)
 - [Notes](#notes)
@@ -32,7 +32,7 @@ This repository contains two Spring Boot 4 projects:
 - Java 21+
 - Spring Boot 4
 - Spring Data JPA
-- H2 in-memory database (development)
+- MySQL DB
 - Lombok
 - Maven
 
@@ -131,12 +131,9 @@ mvn spring-boot:run
 
 ---
 
-## H2 Database Console
+## MySQL Database Console
 
-* **URL:** `http://localhost:9090/h2-console`
-* **JDBC URL:** `jdbc:h2:mem:testdb`
-* **Username:** `sa`
-* **Password:** *(empty)*
+* Use MySQL localhost, you can spin docker as well.
 
 ---
 
@@ -197,5 +194,5 @@ GET http://localhost:8080/products/client/Pen
 
 * The REST client uses Spring 4 `@HttpExchange` style interfaces instead of `RestTemplate`.
 * `Product` DTO in client is implemented as a **Java record** for immutability.
-* H2 in-memory database is used for simplicity. For production, configure MySQL or another RDBMS.
+* configure MySQL or another RDBMS.
 * Lombok annotations (`@Data`, `@Builder`, etc.) are used to reduce boilerplate code.

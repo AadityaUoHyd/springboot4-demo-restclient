@@ -1,0 +1,8 @@
+org\aadi\service\ProductService.class
+org\aadi\repository\ProductRepository.class
+org\aadi\dto\ProductResponse.class
+org\aadi\entity\Product.class
+org\aadi\utils\DataLoader$1.class
+org\aadi\controller\ProductController.class
+org\aadi\ProductServiceApplication.class
+org\aadi\utils\DataLoader.class
