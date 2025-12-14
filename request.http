@@ -1,0 +1,43 @@
+### Add Products via Client
+POST http://localhost:8080/products/client
+Content-Type: application/json
+
+[
+  {
+    "id": 11,
+    "name": "Nexus",
+    "description": "New Book by Yuval Noval Harari",
+    "price": 400.00,
+    "category": "Book"
+  },
+  {
+    "id": 12,
+    "name": "Reynolds Pen",
+    "description": "Pen for writing fast",
+    "price": 100.00,
+    "category": "Pen"
+  }
+]
+
+### Get All Products via Client
+GET http://localhost:8080/products/client
+
+### Get Products by Category via Client
+GET http://localhost:8080/products/client/Home%20%26%20Garden
+
+### Add Products Directly to Service
+POST http://localhost:9090/products
+Content-Type: application/json
+
+[
+  {
+    "id": 13,
+    "name": "Satyendra Sattu",
+    "description": "Black gram sattu",
+    "price": 200.40,
+    "category": "Food - Snacks"
+  }
+]
+
+### Get Products by Category Directly from Service
+GET http://localhost:9090/products/Food%20-%20Snacks

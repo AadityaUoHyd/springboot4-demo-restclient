@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Terracotta Plant Pot Set",
+    "description": "Handcrafted clay pots ideal for indoor and outdoor plants. Durable and eco-friendly.",
+    "price": 985.55,
+    "category": "Home & Garden"
+  },
+  {
+    "id": 2,
+    "name": "Cotton Yoga Mat",
+    "description": "Traditional Indian cotton yoga mat. Eco-friendly and reusable.",
+    "price": 1562.59,
+    "category": "Fitness & Wellness"
+  },
+  {
+    "id": 3,
+    "name": "Masala Veg Burger",
+    "description": "Spiced Indian-style vegetable patty with fresh herbs. Healthy and delicious.",
+    "price": 174.03,
+    "category": "Food - Street Food"
+  },
+  {
+    "id": 4,
+    "name": "Quinoa Khichdi Bowl",
+    "description": "Nutritious quinoa cooked with Indian spices. High in protein and fiber.",
+    "price": 244.04,
+    "category": "Food - Healthy Meals"
+  },
+  {
+    "id": 5,
+    "name": "Roasted Chana Snack Pack",
+    "description": "Crunchy roasted Bengal gram. Perfect for a healthy snack.",
+    "price": 174.40,
+    "category": "Food - Snacks"
+  },
+  {
+    "id": 6,
+    "name": "Bamboo Desk Organizer",
+    "description": "Handcrafted bamboo organizer for home or office. Easy to use and sustainable.",
+    "price": 385.61,
+    "category": "Office Supplies"
+  },
+  {
+    "id": 7,
+    "name": "Handloom Cotton Yoga Mat",
+    "description": "Traditional handwoven mat. Durable, washable, and ideal for yoga practice.",
+    "price": 1926.29,
+    "category": "Fitness & Wellness"
+  },
+  {
+    "id": 8,
+    "name": "Green Moong Dal Chilla",
+    "description": "Protein-rich Indian pancake made from green gram. Ready to eat.",
+    "price": 131.72,
+    "category": "Food - Breakfast"
+  },
+  {
+    "id": 9,
+    "name": "Cold-Pressed Mustard Oil",
+    "description": "Pure Indian mustard oil. Vegan friendly and ideal for traditional cooking.",
+    "price": 522.27,
+    "category": "Food - Oils"
+  },
+  {
+    "id": 10,
+    "name": "Stainless Steel Spice Box (Masala Dabba)",
+    "description": "Essential Indian kitchen item with multiple compartments. Great gift idea.",
+    "price": 841.34,
+    "category": "Kitchen Essentials"
+  }
+]
